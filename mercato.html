@@ -1,0 +1,98 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+<nav class="flex justify-around items-center p-5 border border-gray-300 bg-green-200 ">
+    <h2 class="font-bold text-xl"><span class="text-4xl text-orange-500 font-bold">M</span>ercat<span class="text-4xl text-orange-500 font-bold">O</span></h2>
+    <ul class="flex gap-19">
+        <li><a href="mercato.html">Home</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="">Contact</a></li>
+        <li class="active"><a href="login.html">Login</a></li>
+    </ul>
+
+</nav>
+    <main>
+
+        <section id="offers" class="grid grid-cols-2 p-10 gap-4">
+            <div class="flex justify-around border border-gray-300 rounded-xl shadow-xl items-center">
+                <div class="flex flex-col ">
+                    <p  class="text-gray-500">New offer from Merkato gebeya</p>
+                    <h2 class="py-2 font-bold text-xl">Smart watch</h2>
+                    <h1 class="text-4xl text-orange-500 font-bold">20%</h1>
+                </div>
+                <div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGAUj_vL8MJZwEshAT6MOqeRDigt_N1zYvZTQkTCFRFw&s=10"
+                         width="200" >
+                </div>
+            </div>
+
+            <div class="flex justify-around border border-gray-300 rounded-xl shadow-xl items-center">
+                <div class="flex flex-col ">
+                    <p class="text-gray-500">New offer from Merkato gebeya</p>
+                    <h2 class="py-2 font-bold text-xl">iphone 17 promax</h2>
+                    <h1 class="text-4xl text-orange-500 font-bold">40%</h1>
+                </div>
+                <div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReQy7tPdKEakK-o55e1OGSUXfokhTdpOmIuhonQwmTaw&s=10"
+                         width="200" alt="">
+                </div>
+            </div>
+        </section>
+        <section id="product">
+            <div class="flex justify-evenly items-center m-5">
+                <h1>Our Products</h1>
+                <div>
+                    <input type="search" class="border border-gray-300 rounded-md px-4 py-2" placeholder="Search Product">
+                </div>
+                <ul  class="flex gap-10 text-sm">
+                    <li class="p-1 object-center bg-orange-500 rounded-full">Popular</li>
+                    <li>Electronic</li>
+                    <li>House</li>
+                </ul>
+            </div>
+
+
+            <div class="grid lg:grid-cols-4 md:grid-cols-3 grid-cols-2 gap-4 items-center">
+                <div class="flex flex-col border h-90  bg-blue-300 ">
+                    <div class="absolute border-green-600  w-full h-[40%] border">
+                        <img class="w-full object-cover " src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwCANz8mL0FfqGXxMEhqPi94rbPda5py47rCAuptRKJA&s=10" alt="">
+
+                    </div>
+                    <div class="border border-red-300">
+                        <h2>hp Core i5</h2>
+                        <p>ETB 25000</p>
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+                <div class="flex flex-col items-center m-5 border ">
+                    <img width="200" src="data:image/avif;base64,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" alt="">
+
+                    <h2>hp Core i5</h2>
+                    <p>ETB 25000</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="flex flex-col items-center m-5">
+                    <img width="200" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx1xL9T0O7IXwkXsHdrdCbKMesECAHLBtStnV6bWLAgw&s=10" alt="">
+
+                    <h2>hp Core i5</h2>
+                    <p>ETB 25000</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="flex flex-col items-center m-5">
+                    <img width="200" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSfNaVZuX2mxpzSlTkqP2MtUNPhTNh1nEp5NUqAptehg&s=10" alt="">
+
+                    <h2>hp Core i5</h2>
+                    <p>ETB 25000</p>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

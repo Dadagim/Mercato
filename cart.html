@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+</head>
+<body>
+
+<nav class="flex justify-around items-center p-5 border">
+    <h2>Mercato</h2>
+    <ul class="flex gap-19">
+        <li><a href="mercato.html">Home</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="">Contact</a></li>
+        <li class="active"><a href="login.html">Login</a></li>
+    </ul>
+
+</nav>
+<main>
+    <div>
+        <h2>Your Cart</h2>
+    </div>
+    <section class="grid grid-cols-4 gap-5">
+<!--------------------cart items container ----------->
+        <div class="flex flex-col items-center col-span-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center gap-4">
+                    <img src="../image.jpg"  width="100" alt="">
+                    <h3>Item Name</h3>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button>+</button>
+                    <p>12 Items</p>
+                    <button>-</button>
+                </div>
+            </div>
+            <div class="flex justify-between items-center">
+                <div class="flex items-center gap-4">
+                    <img src="../image.jpg"  width="100" alt="">
+                    <h3>Item Name</h3>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button>+</button>
+                    <p>12 Items</p>
+                    <button>-</button>
+                </div>
+            </div>
+            <div class="flex justify-between items-center">
+                <div class="flex items-center gap-4">
+                    <img src="../image.jpg"  width="100" alt="">
+                    <h3>Item Name</h3>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button>+</button>
+                    <p>12 Items</p>
+                    <button>-</button>
+                </div>
+            </div>
+            <div class="flex justify-between items-center">
+                <div class="flex items-center gap-4">
+                    <img src="../image.jpg"  width="100" alt="">
+                    <h3>Item Name</h3>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button>+</button>
+                    <p>12 Items</p>
+                    <button>-</button>
+                </div>
+            </div>
+        </div>
+
+<!----------------------cart information card like total items,total budget and order button------------->
+        <div>
+            <table>
+                <tr>
+                    <th>Item Name</th>
+                    <th>Price on One Item</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                </tr>
+                <tr>
+                    <th>Wired Earpad</th>
+                    <td>12 </td>
+                    <td>ETB 200</td>
+                    <td>ETB 2400</td>
+                </tr>
+                <tr>
+                    <th>Samsung Smart Watch</th>
+                    <td>3 </td>
+                    <td>ETB 1000</td>
+                    <td>ETB 3000</td>
+                </tr>
+                <tr>
+                    <th>TECNO spark 10</th>
+                    <td>1 </td>
+                    <td>ETB 12000</td>
+                    <td>ETB 1200</td>
+                </tr>
+                <tr>
+                    <th>MacBook</th>
+                    <td>1 </td>
+                    <td>ETB 200000</td>
+                    <td>ETB 200000</td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">Total Quantity: 18 items</td>
+                    <td colspan="2">Total Price: ETB 10300.0</td>
+                </tr>
+            </table>
+
+            <div class="flex gap-5 ">
+                <button class="px-4 py-2 bg-orange-400 text-white">Place Order</button>
+                <button class="px-4 py-2 bg-red-400 text-white">Clear Cart</button>
+            </div>
+        </div>
+    </section>
+
+</main>
+</body>
+</html>
