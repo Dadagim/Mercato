@@ -2,76 +2,98 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Login</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        *{
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
 </head>
 <body>
+<!-- Top Announcement Bar -->
+<div class="bg-gray-900 text-white text-xs py-2 px-4 text-center font-medium">
+    🎉 Free Express Shipping on Orders Over $75 | Use Code: <span class="underline font-bold">SHIPFREE</span>
+</div>
 
-<nav class="flex justify-around items-center p-5 border">
-    <h2>Mercato</h2>
-    <ul class="flex gap-19">
-        <li><a href="mercato.html">Home</a></li>
-        <li><a href="cart.html">Cart</a></li>
-        <li><a href="">Contact</a></li>
-        <li class="active"><a href="login.html">Login</a></li>
-    </ul>
+<!-- Main Navbar Header -->
+<header class="rounded-b-lg">
+    <div class="px-34 flex justify-around  items-center py-6">
+        <h1 class="font-bold text-2xl">Mercato<span class="text-5xl text-blue-700">.</span></h1>
+        <input type="text" placeholder="Search for your dream products" class="border border-gray-400 w-100 px-4 text-sm py-2 rounded-3xl" required>
+        <ul class="flex items-center gap-6 text-sm">
+            <li class="flex gap-2 items-center"><i class="fa-regular  text-2xl font-bold fa-user  font-bold"></i> Account</li>
+            <li class="flex gap-2 items-center"><i class="fa-regular text-2xl font-bold fa-heart"></i> </li>
+            <li class="flex gap-2 items-center"><i class="fa-solid text-2xl fa-cart-arrow-down"></i>Cart</li>
+        </ul>
+    </div>
+    <div class="flex gap-8 items-center px-[10%]  bg-gray-100 shadow-lg  p-3 text-md text-gray-600 ">
+        <a href="#" class="hover:text-blue-300">Electronics</a>
+        <a href="#" class="hover:text-blue-300">House holds</a>
+        <a href="#" class="hover:text-blue-300">Cars & Vehicles</a>
+        <a href="#" class="hover:text-blue-300">Cosmetics & Beauty</a>
+        <a href="#" class="hover:text-blue-300">Furniture</a>
+        <a href="#" class="hover:text-blue-300">Fashion & Clothings</a>
+    </div>
+</header>
 
-</nav>
 <main>
     <div>
         <h2>Your Cart</h2>
     </div>
-    <section class="grid grid-cols-4 gap-5">
+    <section class="grid grid-cols-4 gap-5 ">
 <!--------------------cart items container ----------->
-        <div class="flex flex-col items-center col-span-3">
-            <div class="flex justify-between items-center">
+        <div class="flex flex-col px-20 items-center col-span-3 border-r border-gray-300">
+            <div class="grid grid-cols-3 border-b border-gray-200 p-3  items-center w-full">
                 <div class="flex items-center gap-4">
-                    <img src="../image.jpg"  width="100" alt="">
+                    <img src="https://i.pinimg.com/736x/db/51/95/db519529496b547c93d1ad8b230559b0.jpg"  width="100"  class="rounded-xl">
+                    <h3>Simple Chair</h3>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button class="px-4 py-1 text-bold text-2xl rounded-xl border-gray-400 bg-gray-200 hover:scale-105 hover:shadow-lg border">+</button>
+                    <p>12 Items</p>
+                    <button class="px-4 py-1 text-bold text-2xl rounded-xl border-gray-400 bg-gray-200 hover:scale-105 hover:shadow-lg border" >-</button>
+                </div>
+            </div>
+            <div class="grid grid-cols-3 border-b border-gray-200 p-3 items-center w-full">
+                <div class="flex items-center gap-4">
+                    <img src="https://i.pinimg.com/736x/20/bf/6c/20bf6c8d99abcfb81e8ed137f7eaf59f.jpg"  width="100"  class="rounded-xl">
                     <h3>Item Name</h3>
                 </div>
                 <div class="flex items-center gap-4">
-                    <button>+</button>
+                    <button class="px-4 py-1 text-bold text-2xl rounded-xl border-gray-400 bg-gray-200 hover:scale-105 hover:shadow-lg border">+</button>
                     <p>12 Items</p>
-                    <button>-</button>
+                    <button class="px-4 py-1 text-bold text-2xl rounded-xl border-gray-400 bg-gray-200 hover:scale-105 hover:shadow-lg border" >-</button>
                 </div>
             </div>
-            <div class="flex justify-between items-center">
+            <div class="grid grid-cols-3 border-b border-gray-200 p-3 items-center w-full">
                 <div class="flex items-center gap-4">
-                    <img src="../image.jpg"  width="100" alt="">
-                    <h3>Item Name</h3>
+                    <img src='https://i.pinimg.com/736x/51/48/b5/5148b5fca79402caf4c63f4ea21bef45.jpg'  width="100"  class="rounded-xl">
+                    <h3>Alpha smart watch</h3>
                 </div>
                 <div class="flex items-center gap-4">
-                    <button>+</button>
+                    <button class="px-4 py-1 text-bold text-2xl rounded-xl border-gray-400 bg-gray-200 hover:scale-105 hover:shadow-lg border">+</button>
                     <p>12 Items</p>
-                    <button>-</button>
+                    <button class="px-4 py-1 text-bold text-2xl rounded-xl border-gray-400 bg-gray-200 hover:scale-105 hover:shadow-lg border" >-</button>
                 </div>
             </div>
-            <div class="flex justify-between items-center">
+            <div class="grid grid-cols-3 border-b border-gray-200 p-3 items-center w-full">
                 <div class="flex items-center gap-4">
-                    <img src="../image.jpg"  width="100" alt="">
-                    <h3>Item Name</h3>
+                    <img src="https://i.pinimg.com/736x/3c/59/e8/3c59e81de3aaf780de2f6b0a15cb18dd.jpg"  width="100"  class="rounded-xl">
+                    <h3>Samsung Note 10</h3>
                 </div>
                 <div class="flex items-center gap-4">
-                    <button>+</button>
+                    <button class="px-4 py-1 text-bold text-2xl rounded-xl border-gray-400 bg-gray-200 hover:scale-105 hover:shadow-lg border">+</button>
                     <p>12 Items</p>
-                    <button>-</button>
+                    <button class="px-4 py-1 text-bold text-2xl rounded-xl border-gray-400 bg-gray-200 hover:scale-105 hover:shadow-lg border" >-</button>
                 </div>
             </div>
-            <div class="flex justify-between items-center">
-                <div class="flex items-center gap-4">
-                    <img src="../image.jpg"  width="100" alt="">
-                    <h3>Item Name</h3>
-                </div>
-                <div class="flex items-center gap-4">
-                    <button>+</button>
-                    <p>12 Items</p>
-                    <button>-</button>
-                </div>
-            </div>
+
         </div>
 
 <!----------------------cart information card like total items,total budget and order button------------->
-        <div>
-            <table>
+        <div class="border border-gray-200 p-3 items-center w-full rounded-2xl shadow-lg">
+            <table class="w-full">
                 <tr>
                     <th>Item Name</th>
                     <th>Price on One Item</th>
